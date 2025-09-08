@@ -11,6 +11,6 @@ services:
     build: ./frontend
     container_name: streamlit_frontend
     ports:
-      - "8501:8501"
+      - "8100:8100"
     depends_on:
       - backend

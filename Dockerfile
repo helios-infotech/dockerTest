@@ -59,7 +59,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 
 # Expose FastAPI port
-EXPOSE 8100
+EXPOSE 8101
 
 # Run FastAPI with Uvicorn
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8100"]
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8101"]
